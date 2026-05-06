@@ -1,4 +1,4 @@
-# 慢慢回来 / Slowly Back
+# Slowly Back
 
 A calming iOS MVP about restoring a small inner world through tiny daily care, emotional naming, journaling, and rest.
 
